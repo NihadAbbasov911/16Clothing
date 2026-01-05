@@ -144,3 +144,5 @@ wwwroot\admin\js\jquery.dataTables.js
 wwwroot\admin\js\off-canvas.js
 wwwroot\admin\js\tabs.js
 wwwroot\admin\js\template.js
+wwwroot\admin\images\29c8f3e4-9982-422b-9571-524d0a4d93e6Screenshot 2024-05-16 004739.png
+wwwroot\assets\images\be61b341-d7cc-4e64-ad60-7987cc3b67fa_Screenshot 2024-05-16 004739.png

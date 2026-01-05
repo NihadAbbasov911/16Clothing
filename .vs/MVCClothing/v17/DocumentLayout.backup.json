@@ -3,80 +3,84 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Migrations\\20260105104624_CreateSliders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MVCClothing\\Migrations\\20260105104624_CreateSliders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\views\\slide\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\views\\slide\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\views\\slide\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\views\\slide\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\models\\slide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\models\\slide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\controllers\\slidecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\controllers\\slidecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\views\\home\\contacts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\views\\home\\contacts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\views\\home\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\views\\home\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\views\\home\\table.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\views\\home\\table.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Migrations\\20260105143757_Producttt1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MVCClothing\\Migrations\\20260105143757_Producttt1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\views\\slide\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\views\\slide\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\views\\slide\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\views\\slide\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\models\\slide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\models\\slide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\views\\home\\contacts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\views\\home\\contacts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\views\\home\\table.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\views\\home\\table.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\views\\home\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\views\\home\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -95,16 +99,16 @@
       "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\migrations\\20260105083436_addproducttitlemaxlength.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\migrations\\20260105083436_addproducttitlemaxlength.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\migrations\\20260105081053_makedescriptionandimagenullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\migrations\\20260105081053_makedescriptionandimagenullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|c:\\users\\user\\desktop\\apa201\\mvcclothing\\mvcclothing\\migrations\\20260105104624_createsliders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33B90F35-24EE-4F1C-9F54-A9A85FE45CE6}|MVCClothing\\MVCClothing.csproj|solutionrelative:mvcclothing\\migrations\\20260105104624_createsliders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -114,37 +118,49 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 16,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
+              "Title": "20260105143757_Producttt1.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Migrations\\20260105143757_Producttt1.cs",
+              "RelativeDocumentMoniker": "MVCClothing\\Migrations\\20260105143757_Producttt1.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Migrations\\20260105143757_Producttt1.cs",
+              "RelativeToolTip": "MVCClothing\\Migrations\\20260105143757_Producttt1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T14:37:57.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
               "Title": "20260105104624_CreateSliders.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Migrations\\20260105104624_CreateSliders.cs",
               "RelativeDocumentMoniker": "MVCClothing\\Migrations\\20260105104624_CreateSliders.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Migrations\\20260105104624_CreateSliders.cs",
               "RelativeToolTip": "MVCClothing\\Migrations\\20260105104624_CreateSliders.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-05T10:46:25.031Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-05T10:46:25.031Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Areas\\Admin\\Views\\Slide\\Index.cshtml",
               "RelativeDocumentMoniker": "MVCClothing\\Areas\\Admin\\Views\\Slide\\Index.cshtml",
               "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Areas\\Admin\\Views\\Slide\\Index.cshtml",
               "RelativeToolTip": "MVCClothing\\Areas\\Admin\\Views\\Slide\\Index.cshtml",
-              "ViewState": "AgIAACwAAAAAAAAAAAAswDsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-05T08:52:42.724Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Areas\\Admin\\Views\\Slide\\Create.cshtml",
               "RelativeDocumentMoniker": "MVCClothing\\Areas\\Admin\\Views\\Slide\\Create.cshtml",
@@ -157,26 +173,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "Slide.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Models\\Slide.cs",
               "RelativeDocumentMoniker": "MVCClothing\\Models\\Slide.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Models\\Slide.cs",
               "RelativeToolTip": "MVCClothing\\Models\\Slide.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-05T08:49:49.786Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "SlideController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Areas\\Admin\\Controllers\\SlideController.cs",
               "RelativeDocumentMoniker": "MVCClothing\\Areas\\Admin\\Controllers\\SlideController.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Areas\\Admin\\Controllers\\SlideController.cs",
               "RelativeToolTip": "MVCClothing\\Areas\\Admin\\Controllers\\SlideController.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAkwEEAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwEEAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-05T08:47:00.676Z",
               "EditorCaption": ""
@@ -195,7 +211,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 19,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Areas\\Admin\\Views\\Home\\Edit.cshtml",
               "RelativeDocumentMoniker": "MVCClothing\\Areas\\Admin\\Views\\Home\\Edit.cshtml",
@@ -219,19 +235,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 4,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Areas\\Admin\\Views\\Home\\Create.cshtml",
               "RelativeDocumentMoniker": "MVCClothing\\Areas\\Admin\\Views\\Home\\Create.cshtml",
               "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Areas\\Admin\\Views\\Home\\Create.cshtml",
               "RelativeToolTip": "MVCClothing\\Areas\\Admin\\Views\\Home\\Create.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-03T18:25:32.747Z"
+              "WhenOpened": "2026-01-03T18:25:32.747Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Areas\\Admin\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "MVCClothing\\Areas\\Admin\\Views\\_ViewImports.cshtml",
@@ -243,7 +260,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 18,
               "Title": "Detail.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Areas\\Admin\\Views\\Home\\Detail.cshtml",
               "RelativeDocumentMoniker": "MVCClothing\\Areas\\Admin\\Views\\Home\\Detail.cshtml",
@@ -251,24 +268,24 @@
               "RelativeToolTip": "MVCClothing\\Areas\\Admin\\Views\\Home\\Detail.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-03T17:24:55.025Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-03T17:24:55.025Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 11,
               "Title": "Table.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Areas\\Admin\\Views\\Home\\Table.cshtml",
               "RelativeDocumentMoniker": "MVCClothing\\Areas\\Admin\\Views\\Home\\Table.cshtml",
               "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Areas\\Admin\\Views\\Home\\Table.cshtml",
               "RelativeToolTip": "MVCClothing\\Areas\\Admin\\Views\\Home\\Table.cshtml",
-              "ViewState": "AgIAACQAAAAAAAAAAAAAADAAAAA7AAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-03T16:51:04.124Z"
+              "WhenOpened": "2026-01-03T16:51:04.124Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "_ViewStart.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Areas\\Admin\\Views\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "MVCClothing\\Areas\\Admin\\Views\\_ViewStart.cshtml",
@@ -280,19 +297,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 16,
               "Title": "_AdminLayout.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
               "RelativeDocumentMoniker": "MVCClothing\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
               "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
               "RelativeToolTip": "MVCClothing\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
-              "ViewState": "AgIAABEBAAAAAAAAAAAqwCYBAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABMBAAAAAAAAAAAgwC0BAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-02T17:08:18.004Z"
+              "WhenOpened": "2026-01-02T17:08:18.004Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 13,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Areas\\Admin\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "MVCClothing\\Areas\\Admin\\Views\\Home\\Index.cshtml",
@@ -300,24 +318,25 @@
               "RelativeToolTip": "MVCClothing\\Areas\\Admin\\Views\\Home\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADIBAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-02T17:07:31.677Z"
+              "WhenOpened": "2026-01-02T17:07:31.677Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 0,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Areas\\Admin\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "MVCClothing\\Areas\\Admin\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Areas\\Admin\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "MVCClothing\\Areas\\Admin\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEUAAAANAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Areas\\Admin\\Controllers\\HomeController.cs*",
+              "RelativeToolTip": "MVCClothing\\Areas\\Admin\\Controllers\\HomeController.cs*",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAUwFAAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-02T17:07:20.422Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 17,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\DAL\\AppDbContext.cs",
               "RelativeDocumentMoniker": "MVCClothing\\DAL\\AppDbContext.cs",
@@ -325,24 +344,24 @@
               "RelativeToolTip": "MVCClothing\\DAL\\AppDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-02T16:32:46.438Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-02T16:32:46.438Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 3,
               "Title": "Product.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Models\\Product.cs",
               "RelativeDocumentMoniker": "MVCClothing\\Models\\Product.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Models\\Product.cs",
               "RelativeToolTip": "MVCClothing\\Models\\Product.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA4AAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-02T15:57:00.837Z"
+              "WhenOpened": "2026-01-02T15:57:00.837Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 10,
               "Title": "HomeVM.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\ViewModels\\HomeVM.cs",
               "RelativeDocumentMoniker": "MVCClothing\\ViewModels\\HomeVM.cs",
@@ -350,24 +369,25 @@
               "RelativeToolTip": "MVCClothing\\ViewModels\\HomeVM.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-02T15:55:56.858Z"
+              "WhenOpened": "2026-01-02T15:55:56.858Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "Contacts.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Views\\Home\\Contacts.cshtml",
               "RelativeDocumentMoniker": "MVCClothing\\Views\\Home\\Contacts.cshtml",
               "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Views\\Home\\Contacts.cshtml",
               "RelativeToolTip": "MVCClothing\\Views\\Home\\Contacts.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJIAAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAJIAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-02T11:29:25.026Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "About.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Views\\Home\\About.cshtml",
               "RelativeDocumentMoniker": "MVCClothing\\Views\\Home\\About.cshtml",
@@ -379,19 +399,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 14,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Program.cs",
               "RelativeDocumentMoniker": "MVCClothing\\Program.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Program.cs",
               "RelativeToolTip": "MVCClothing\\Program.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAiwB4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-02T10:46:22.371Z"
+              "WhenOpened": "2026-01-02T10:46:22.371Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "_ViewStart.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Views\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "MVCClothing\\Views\\_ViewStart.cshtml",
@@ -403,39 +424,42 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 15,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "MVCClothing\\Views\\Shared\\_Layout.cshtml",
               "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "MVCClothing\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFYAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAFYAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-02T10:42:40.938Z"
+              "WhenOpened": "2026-01-02T10:42:40.938Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "MVCClothing\\Views\\Home\\Index.cshtml",
               "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Views\\Home\\Index.cshtml",
               "RelativeToolTip": "MVCClothing\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAFsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-02T10:39:27Z"
+              "WhenOpened": "2026-01-02T10:39:27Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 7,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "MVCClothing\\Controllers\\HomeController.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\APA201\\MVCClothing\\MVCClothing\\Controllers\\HomeController.cs",
               "RelativeToolTip": "MVCClothing\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-02T10:39:15.268Z"
+              "WhenOpened": "2026-01-02T10:39:15.268Z",
+              "EditorCaption": ""
             }
           ]
         }

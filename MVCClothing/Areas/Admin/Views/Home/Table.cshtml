@@ -20,6 +20,9 @@
                                     No
                                 </th>
                                 <th>
+                                    Image
+                                </th>
+                                <th>
                                     Name
                                 </th>
                                 <th>
@@ -40,11 +43,12 @@
                                         @count
                                     </td>
                                     <td>
-                                        @product.Title
+                                        <img src="~/assets/images/@product.ImagePath" alt=""/>
                                     </td>
                                     <td>
-                                        
+                                        @product.Title
                                     </td>
+                                   
                                     <td>
                                         <a asp-action="edit" asp-route-id="@product.Id" class="btn btn-warning"><i class="mdi mdi-lead-pencil"></i></a>
                                         <a asp-action="delete" asp-route-id="@product.Id" class=" btn btn-danger">
