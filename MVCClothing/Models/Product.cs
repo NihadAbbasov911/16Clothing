@@ -1,0 +1,17 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace MVCClothing.Models
+{
+    public class Product
+    {
+        public int Id { get; set; }
+        public string? ImagePath { get; set; }
+        [Required]
+        [MaxLength(30, ErrorMessage = "Name 30-dan çox ola bilməz")]
+        public string Title { get; set; }
+        public int Price { get; set; }
+        public string? Description { get; set; }
+        
+        
+    }
+}
